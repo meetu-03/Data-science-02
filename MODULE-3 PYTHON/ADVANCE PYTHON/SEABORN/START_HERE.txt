@@ -1,0 +1,6 @@
+SEABORN LEARNING PROJECT
+
+1. Read README.md first.
+2. Install requirements: python -m pip install -r requirements.txt
+3. Run files in order: 00, 01, 02 ... 28.
+4. Practice with 28_practice_tasks.py.
