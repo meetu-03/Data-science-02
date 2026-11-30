@@ -1,0 +1,121 @@
+Order_ID,Customer_ID,Order_Date,Product,Category,Quantity,Unit_Price,Discount,Payment_Mode,City,Sales,Final_Sales
+0,19,2025-04-22,Phone,Accessories,1,45377,13,Card,Mumbai,45377.0,39477.99
+1,20,2025-02-19,Tablet,Gadgets,1,14218,21,Cash,Chennai,14218.0,11232.220000000001
+2,30,2025-06-15,Tablet,Gadgets,4,22605,14,Card,Chennai,43262.0,37205.32
+3,38,2025-01-02,Watch,Accessories,2,27740,1,Card,Pune,55480.0,54925.2
+4,2,2025-05-31,Headphones,Gadgets,1,24776,2,Card,Mumbai,24776.0,24280.48
+5,6,2025-04-27,Headphones,Electronics,1,28091,21,Card,Mumbai,28091.0,22191.89
+6,33,2025-02-15,Tablet,Accessories,5,40381,8,Cash,Mumbai,201905.0,185752.6
+7,37,2025-05-10,Phone,Gadgets,3,25199,21,Cash,Delhi,75597.0,59721.630000000005
+8,10,2025-03-16,Phone,Accessories,1,17216,4,Card,Pune,17216.0,16527.36
+9,13,2025-05-31,Tablet,Electronics,2,21510,24,Card,Mumbai,43020.0,32695.2
+10,34,2025-06-29,Tablet,Gadgets,4,39845,4,Card,Bengaluru,159380.0,153004.8
+11,17,2025-02-20,Phone,Electronics,2,28997,17,Cash,Bengaluru,57994.0,48135.02
+12,11,2025-03-26,Laptop,Accessories,4,23457,11,Card,Mumbai,93828.0,83506.92
+13,33,2025-02-08,Laptop,Gadgets,2,48349,4,Card,Delhi,96698.0,92830.08
+14,11,2025-05-05,Laptop,Accessories,4,13069,8,Cash,Pune,52276.0,48093.920000000006
+15,16,2025-04-26,Phone,Electronics,1,23174,11,Card,Delhi,23174.0,20624.86
+16,26,2025-06-02,Tablet,Electronics,5,47959,5,Cash,Bengaluru,239795.0,227805.25
+17,22,2025-05-25,Phone,Gadgets,4,41954,11,Cash,Mumbai,167816.0,149356.24
+18,4,2025-06-25,Laptop,Electronics,3,28969,3,Net Banking,Chennai,86907.0,84299.79
+19,2,2025-06-23,Phone,Accessories,4,3265,16,UPI,Pune,13060.0,10970.4
+20,34,2025-06-11,Headphones,Electronics,1,28093,24,UPI,Bengaluru,28093.0,21350.68
+21,30,2025-01-28,Phone,Gadgets,4,19586,9,Card,Mumbai,78344.0,71293.04000000001
+22,33,2025-01-08,Watch,Gadgets,3,48436,11,Net Banking,Pune,145308.0,129324.12
+23,21,2025-03-28,Tablet,Accessories,1,28244,17,Card,Chennai,28244.0,23442.52
+24,32,2025-03-04,Laptop,Accessories,1,28937,24,UPI,Pune,28937.0,21992.12
+25,13,2025-06-11,Watch,Accessories,3,31205,5,Card,Mumbai,93615.0,88934.25
+26,18,2025-05-24,Watch,Gadgets,4,20705,4,Card,Delhi,82820.0,79507.2
+27,31,2025-03-18,Headphones,Gadgets,4,12875,9,Net Banking,Pune,51500.0,46865.0
+28,5,2025-04-14,Laptop,Accessories,1,25825,24,UPI,Chennai,25825.0,19627.0
+29,12,2025-04-17,Headphones,Electronics,1,20264,14,Cash,Bengaluru,20264.0,17427.04
+30,5,2025-06-10,Headphones,Electronics,2,41587,1,UPI,Delhi,83174.0,82342.26
+31,18,2025-01-05,Headphones,Accessories,2,47376,11,Cash,Chennai,94752.0,84329.28
+32,39,2025-03-30,Headphones,Accessories,1,23579,25,Net Banking,Bengaluru,23579.0,17684.25
+33,6,2025-05-02,Tablet,Accessories,1,32618,3,Net Banking,Chennai,32618.0,31639.46
+34,15,2025-03-23,Phone,Gadgets,2,10133,6,UPI,Chennai,20266.0,19050.039999999997
+35,16,2025-06-15,Watch,Accessories,1,29455,25,UPI,Delhi,29455.0,22091.25
+36,36,2025-06-21,Watch,Gadgets,1,8107,1,UPI,Delhi,8107.0,8025.93
+37,8,2025-05-29,Headphones,Electronics,2,3732,17,UPI,Bengaluru,7464.0,6195.12
+38,20,2025-03-25,Phone,Accessories,2,10646,13,UPI,Chennai,21292.0,18524.04
+39,11,2025-06-09,Tablet,Electronics,3,3082,21,Card,Bengaluru,9246.0,7304.34
+40,1,2025-01-14,Tablet,Electronics,1,43262,23,Card,Chennai,43262.0,33311.74
+41,30,2025-04-29,Laptop,Accessories,3,10964,9,UPI,Pune,32892.0,29931.72
+42,3,2025-02-18,Laptop,Electronics,5,45733,7,Net Banking,Chennai,228665.0,212658.44999999998
+43,11,2025-02-14,Tablet,Accessories,5,7322,24,Cash,Delhi,36610.0,27823.6
+44,20,2025-05-03,Tablet,Gadgets,1,33718,15,Net Banking,Delhi,33718.0,28660.3
+45,19,2025-05-19,Phone,Gadgets,2,49195,21,Cash,Delhi,98390.0,77728.1
+46,5,2025-06-09,Phone,Accessories,4,5981,0,Cash,Mumbai,23924.0,23924.0
+47,39,2025-02-08,Laptop,Accessories,1,635,25,UPI,Bengaluru,635.0,476.25
+48,30,2025-06-06,Watch,Electronics,3,14535,11,Card,Mumbai,43605.0,38808.45
+49,38,2025-05-30,Tablet,Gadgets,5,18609,5,Cash,Delhi,93045.0,88392.75
+50,4,2025-02-26,Phone,Electronics,4,24578,16,UPI,Chennai,98312.0,82582.08
+51,29,2025-01-12,Headphones,Gadgets,1,3391,12,Cash,Mumbai,3391.0,2984.08
+52,12,2025-05-19,Watch,Electronics,2,3921,19,Cash,Chennai,7842.0,6352.02
+53,22,2025-05-29,Phone,Accessories,1,32180,10,Card,Mumbai,32180.0,28962.0
+54,37,2025-03-24,Watch,Electronics,3,4939,7,Net Banking,Bengaluru,14817.0,13779.81
+55,11,2025-01-30,Headphones,Electronics,5,2803,15,Net Banking,Bengaluru,14015.0,11912.75
+56,29,2025-01-27,Headphones,Accessories,4,19457,23,Cash,Bengaluru,77828.0,59927.560000000005
+57,7,2025-03-09,Tablet,Gadgets,4,3886,6,Net Banking,Mumbai,15544.0,14611.359999999999
+58,13,2025-05-17,Watch,Gadgets,4,7784,16,Net Banking,Bengaluru,31136.0,26154.239999999998
+59,38,2025-02-27,Laptop,Electronics,2,4457,2,UPI,Delhi,8914.0,8735.72
+60,17,2025-01-06,Laptop,Accessories,5,24504,4,UPI,Mumbai,122520.0,117619.2
+61,21,2025-05-05,Watch,Electronics,1,13953,12,UPI,Mumbai,13953.0,12278.64
+62,12,2025-05-14,Tablet,Gadgets,1,41652,1,UPI,Chennai,41652.0,41235.48
+63,5,2025-02-02,Tablet,Gadgets,2,29029,16,Net Banking,Mumbai,58058.0,48768.72
+64,17,2025-04-11,Headphones,Accessories,3,16979,15,Card,Delhi,50937.0,43296.45
+65,25,2025-03-13,Phone,Accessories,2,40369,9,UPI,Bengaluru,80738.0,73471.58
+66,18,2025-04-01,Headphones,Accessories,3,10367,19,Card,Pune,31101.0,25191.81
+67,31,2025-01-02,Watch,Gadgets,5,13725,25,Net Banking,Mumbai,68625.0,51468.75
+68,15,2025-04-25,Watch,Electronics,3,7411,23,Card,Chennai,22233.0,17119.41
+69,24,2025-02-17,Laptop,Accessories,3,14516,10,Card,Bengaluru,43548.0,39193.200000000004
+70,31,2025-04-10,Watch,Gadgets,4,20771,15,Cash,Mumbai,83084.0,70621.4
+71,36,2025-03-17,Headphones,Accessories,1,41311,7,Card,Pune,41311.0,38419.229999999996
+72,17,2025-04-20,Headphones,Accessories,5,18393,2,Card,Chennai,91965.0,90125.7
+73,2,2025-01-20,Laptop,Electronics,5,37424,21,Cash,Chennai,187120.0,147824.80000000002
+74,29,2025-03-07,Watch,Gadgets,1,42338,10,Card,Chennai,42338.0,38104.200000000004
+75,21,2025-04-24,Phone,Electronics,4,6777,12,Net Banking,Bengaluru,27108.0,23855.04
+76,35,2025-05-19,Watch,Accessories,5,36548,10,Cash,Bengaluru,182740.0,164466.0
+77,18,2025-03-10,Phone,Gadgets,1,40414,7,UPI,Pune,40414.0,37585.02
+78,15,2025-01-05,Laptop,Accessories,1,17937,18,Net Banking,Delhi,17937.0,14708.340000000002
+79,3,2025-05-11,Watch,Accessories,1,41646,7,UPI,Pune,41646.0,38730.78
+80,18,2025-04-01,Tablet,Accessories,5,40411,0,Cash,Pune,202055.0,202055.0
+81,26,2025-04-28,Phone,Electronics,3,9302,24,Cash,Pune,27906.0,21208.56
+82,31,2025-01-29,Watch,Electronics,5,8507,18,UPI,Delhi,42535.0,34878.700000000004
+83,34,2025-03-19,Watch,Gadgets,1,31533,25,Card,Chennai,31533.0,23649.75
+84,9,2025-06-09,Laptop,Gadgets,4,21231,21,Net Banking,Delhi,84924.0,67089.96
+85,24,2025-06-06,Headphones,Electronics,4,10238,16,Card,Delhi,40952.0,34399.68
+86,32,2025-02-26,Watch,Gadgets,3,48760,25,UPI,Mumbai,146280.0,109710.0
+87,11,2025-04-24,Headphones,Accessories,4,12552,7,Net Banking,Pune,50208.0,46693.439999999995
+88,14,2025-01-16,Headphones,Gadgets,1,9028,4,Card,Delhi,9028.0,8666.88
+89,33,2025-05-26,Tablet,Electronics,1,24953,18,Card,Pune,24953.0,20461.460000000003
+90,23,2025-02-18,Tablet,Gadgets,4,18563,17,Net Banking,Mumbai,74252.0,61629.159999999996
+91,20,2025-03-03,Phone,Gadgets,5,26349,5,Cash,Pune,131745.0,125157.75
+92,27,2025-06-23,Laptop,Gadgets,5,16494,25,Cash,Delhi,82470.0,61852.5
+93,20,2025-04-08,Phone,Electronics,4,24212,8,Net Banking,Pune,96848.0,89100.16
+94,39,2025-06-07,Headphones,Accessories,3,23496,25,UPI,Bengaluru,70488.0,52866.0
+95,30,2025-02-05,Watch,Electronics,5,27286,14,Net Banking,Pune,136430.0,117329.8
+96,3,2025-05-17,Watch,Electronics,1,45532,4,Cash,Mumbai,45532.0,43710.72
+97,6,2025-06-29,Phone,Electronics,4,11051,10,Cash,Pune,44204.0,39783.6
+98,22,2025-01-14,Laptop,Accessories,3,21142,3,Cash,Chennai,63426.0,61523.22
+99,32,2025-02-13,Watch,Electronics,4,39039,9,Cash,Bengaluru,156156.0,142101.96
+100,3,2025-01-27,Headphones,Gadgets,5,45466,14,Cash,Delhi,227330.0,195503.8
+101,27,2025-02-16,Headphones,Electronics,1,14253,25,Net Banking,Mumbai,14253.0,10689.75
+102,30,2025-02-25,Watch,Accessories,4,47488,25,Card,Bengaluru,189952.0,142464.0
+103,31,2025-01-14,Phone,Accessories,1,45677,4,Card,Bengaluru,45677.0,43849.92
+104,35,2025-06-11,Watch,Electronics,3,14272,17,Card,Delhi,42816.0,35537.28
+105,8,2025-02-16,Headphones,Accessories,1,26000,15,Cash,Bengaluru,26000.0,22100.0
+106,22,2025-06-15,Headphones,Gadgets,2,35829,9,Card,Delhi,71658.0,65208.78
+107,32,2025-05-18,Phone,Gadgets,5,15532,1,Net Banking,Delhi,77660.0,76883.4
+108,14,2025-02-01,Phone,Electronics,3,11489,14,Cash,Bengaluru,34467.0,29641.62
+109,8,2025-05-06,Phone,Gadgets,4,9132,2,Net Banking,Mumbai,36528.0,35797.44
+110,19,2025-05-20,Headphones,Electronics,5,23589,21,Cash,Bengaluru,117945.0,93176.55
+111,4,2025-01-24,Tablet,Gadgets,5,24517,5,Net Banking,Chennai,122585.0,116455.75
+112,9,2025-01-24,Laptop,Accessories,1,36296,20,Card,Mumbai,36296.0,29036.800000000003
+113,34,2025-03-09,Laptop,Gadgets,2,19126,25,Net Banking,Chennai,38252.0,28689.0
+114,27,2025-01-13,Laptop,Accessories,5,24822,12,Cash,Pune,124110.0,109216.8
+115,34,2025-03-17,Tablet,Gadgets,4,31343,18,UPI,Chennai,125372.0,102805.04000000001
+116,33,2025-03-28,Tablet,Accessories,3,37297,10,Card,Bengaluru,111891.0,100701.90000000001
+117,35,2025-04-30,Watch,Gadgets,1,25173,22,Card,Delhi,25173.0,19634.940000000002
+118,13,2025-04-13,Headphones,Gadgets,4,9559,18,Cash,Mumbai,38236.0,31353.520000000004
+119,19,2025-03-24,Phone,Electronics,1,2329,1,Card,Chennai,2329.0,2305.71
