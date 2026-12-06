@@ -1,0 +1,19 @@
+services:
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: sqlite:////data/launchloop.db
+      LAUNCHLOOP_SECRET: local-compose-change-me
+      CORS_ORIGINS: http://localhost:8080,http://127.0.0.1:8080
+      ENVIRONMENT: development
+      UPLOAD_DIR: /data/resumes
+    ports: ["8000:8000"]
+    volumes: ["launchloop-data:/data"]
+  web:
+    build: .
+    args:
+      VITE_API_URL: http://localhost:8000/api
+    depends_on: [api]
+    ports: ["8080:80"]
+volumes:
+  launchloop-data:
