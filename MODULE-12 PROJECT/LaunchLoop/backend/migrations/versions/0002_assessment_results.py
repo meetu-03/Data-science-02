@@ -11,20 +11,23 @@ depends_on = None
 def upgrade():
     inspector = sa.inspect(op.get_bind())
     existing_columns = {column['name'] for column in inspector.get_columns('questions')}
-    with op.batch_alter_table('questions', recreate='always') as batch:
-        if 'module_id' not in existing_columns:
-            batch.add_column(sa.Column('module_id', sa.Integer(), nullable=True))
-        if 'topic' not in existing_columns:
-            batch.add_column(sa.Column('topic', sa.String(length=120), nullable=False, server_default='General'))
-        if 'skill_id' not in existing_columns:
-            batch.add_column(sa.Column('skill_id', sa.Integer(), nullable=True))
-        if 'time_limit' not in existing_columns:
-            batch.add_column(sa.Column('time_limit', sa.Integer(), nullable=False, server_default='120'))
-        foreign_keys = {fk.get('name') for fk in inspector.get_foreign_keys('questions')}
-        if 'fk_questions_module_id' not in foreign_keys:
-            batch.create_foreign_key('fk_questions_module_id', 'course_modules', ['module_id'], ['id'])
-        if 'fk_questions_skill_id' not in foreign_keys:
-            batch.create_foreign_key('fk_questions_skill_id', 'skills', ['skill_id'], ['id'])
+    foreign_keys = {fk.get('name') for fk in inspector.get_foreign_keys('questions')}
+    missing_columns = {'module_id', 'topic', 'skill_id', 'time_limit'} - existing_columns
+    missing_fks = {'fk_questions_module_id', 'fk_questions_skill_id'} - foreign_keys
+    if missing_columns or (op.get_bind().dialect.name == 'sqlite' and missing_fks):
+        with op.batch_alter_table('questions') as batch:
+            if 'module_id' not in existing_columns:
+                batch.add_column(sa.Column('module_id', sa.Integer(), nullable=True))
+            if 'topic' not in existing_columns:
+                batch.add_column(sa.Column('topic', sa.String(length=120), nullable=False, server_default='General'))
+            if 'skill_id' not in existing_columns:
+                batch.add_column(sa.Column('skill_id', sa.Integer(), nullable=True))
+            if 'time_limit' not in existing_columns:
+                batch.add_column(sa.Column('time_limit', sa.Integer(), nullable=False, server_default='120'))
+            if 'fk_questions_module_id' not in foreign_keys:
+                batch.create_foreign_key('fk_questions_module_id', 'course_modules', ['module_id'], ['id'])
+            if 'fk_questions_skill_id' not in foreign_keys:
+                batch.create_foreign_key('fk_questions_skill_id', 'skills', ['skill_id'], ['id'])
     if not inspector.has_table('assessment_answers'):
         op.create_table(
         'assessment_answers',

@@ -16,8 +16,15 @@ from sqlalchemy import Boolean, DateTime, Float, ForeignKey, Integer, String, Te
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column
 
+def normalize_database_url(url: str) -> str:
+    if url.startswith('postgres://'):
+        return 'postgresql+psycopg://' + url[len('postgres://'):]
+    if url.startswith('postgresql://'):
+        return 'postgresql+psycopg://' + url[len('postgresql://'):]
+    return url
+
 DEFAULT_DATABASE_URL=f"sqlite:///{(Path(__file__).resolve().parent / 'launchloop.db').as_posix()}"
-DATABASE_URL=os.getenv('DATABASE_URL',DEFAULT_DATABASE_URL); SECRET=os.getenv('LAUNCHLOOP_SECRET','local-only-change-me'); ALGORITHM='HS256'
+DATABASE_URL=normalize_database_url(os.getenv('DATABASE_URL',DEFAULT_DATABASE_URL)); SECRET=os.getenv('LAUNCHLOOP_SECRET','local-only-change-me'); ALGORITHM='HS256'
 engine=create_engine(DATABASE_URL,connect_args={'check_same_thread':False} if DATABASE_URL.startswith('sqlite') else {},pool_pre_ping=True)
 class Base(DeclarativeBase): pass
 class User(Base):

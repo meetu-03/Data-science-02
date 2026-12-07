@@ -12,7 +12,7 @@ def upgrade():
     inspector = sa.inspect(op.get_bind())
     columns = {column['name'] for column in inspector.get_columns('mentors')}
     if 'user_id' not in columns:
-        with op.batch_alter_table('mentors', recreate='always') as batch:
+        with op.batch_alter_table('mentors') as batch:
             batch.add_column(sa.Column('user_id', sa.Integer(), nullable=True))
             batch.create_foreign_key('fk_mentors_user_id', 'users', ['user_id'], ['id'])
             batch.create_unique_constraint('uq_mentors_user_id', ['user_id'])

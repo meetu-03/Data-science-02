@@ -14,7 +14,7 @@ class college:
         self.name=name
         self.adress=adress
 
-obj=college("DU","rajkot")
+obj=college("DU","delhi")
 print(obj.name)
 print(obj.adress)       
 
