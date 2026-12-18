@@ -1,0 +1,26 @@
+[
+  {
+    "id": "vDpgGKncdpnUV0Ce",
+    "email": "phase1@example.com",
+    "name": "Test Viewer",
+    "salt": "ff9db4a4236443c823259e2d8b8e0140",
+    "password_hash": "5c8c6740b0b846bd31a182b0eaa14c0023bf90edf1530f1edf31e6d172c077f1",
+    "role": "user",
+    "watchlist": [
+      "neon-horizon"
+    ],
+    "history": {}
+  },
+  {
+    "id": "lY4LGo8RgmfulEi4",
+    "email": "pytest-viewer@example.com",
+    "name": "Pytest Viewer",
+    "salt": "1c1fd616cdaff870212b66a98a154e0b",
+    "password_hash": "e040fac922972b65288409693cc60beb1869648165a1e2992cf8ae3ace789f2a",
+    "role": "user",
+    "watchlist": [
+      "neon-horizon"
+    ],
+    "history": {}
+  }
+]

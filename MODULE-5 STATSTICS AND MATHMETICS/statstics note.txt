@@ -1,0 +1,3 @@
+# sum  = sum is the total value obtained by adding all observations in a dataset
+# avg  = avg is calculated by diving the sum of all observation by the total number of product
+# 

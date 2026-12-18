@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Look up English words, explore their meanings, and hear how they sound."
+    />
+    <meta name="theme-color" content="#f8f8f5" />
+    <title>Wordwell — A little more meaning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Wordwell home">
+          <span class="brand-mark" aria-hidden="true">w.</span>
+          <span>wordwell</span>
+        </a>
+        <span class="topbar-note">A little more meaning</span>
+      </header>
+
+      <section class="hero" aria-labelledby="page-title">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR DAILY WORD DESK</div>
+        <h1 id="page-title">Find the words<br />you’re <em>looking for.</em></h1>
+        <p class="hero-copy">
+          Discover what a word means, how it sounds, and the little details that make it yours.
+        </p>
+
+        <form class="search-form" id="search-form" role="search">
+          <label class="sr-only" for="word-input">Enter an English word</label>
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.7" />
+            <path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+          </svg>
+          <input
+            id="word-input"
+            name="word"
+            type="search"
+            placeholder="Try a word, like “serendipity”"
+            autocomplete="off"
+            spellcheck="false"
+            autofocus
+          />
+          <button class="search-button" id="search-button" type="submit">
+            <span>Search</span>
+            <span class="button-spinner" aria-hidden="true"></span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </form>
+
+        <div class="suggestions" aria-label="Word suggestions">
+          <span>TRY</span>
+          <button class="suggestion" type="button" data-word="luminous">luminous</button>
+          <button class="suggestion" type="button" data-word="sonder">sonder</button>
+          <button class="suggestion" type="button" data-word="ephemeral">ephemeral</button>
+        </div>
+        <div class="recent-searches" id="recent-searches" aria-label="Recent searches" hidden>
+          <span class="recent-label">RECENT</span>
+          <div class="recent-list" id="recent-list"></div>
+        </div>
+      </section>
+
+      <section class="results" id="results" aria-label="Dictionary result" aria-live="polite">
+        <div class="empty-state" id="empty-state">
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M13 10.5c4.2-1.6 8.6-.8 11 1.1v26c-2.4-1.9-6.8-2.7-11-1.1V10.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+              <path d="M35 10.5c-4.2-1.6-8.6-.8-11 1.1v26c2.4-1.9 6.8-2.7 11-1.1V10.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+              <path d="M17 17h3m-3 5h3m8-5h3m-3 5h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </div>
+          <p class="empty-title">Your next favorite word is out there.</p>
+          <p class="empty-copy">Look one up and let the meaning find you.</p>
+        </div>
+        <div class="result-card" id="result-card" hidden></div>
+      </section>
+
+      <footer class="footer">
+        <span>Words open worlds.</span>
+        <span class="footer-dot" aria-hidden="true"></span>
+        <span>Keep exploring</span>
+      </footer>
+    </main>
+  </body>
+</html>
